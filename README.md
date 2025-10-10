@@ -1,6 +1,6 @@
 # InflAIM MLTC Paper — Supplementary Figure S1 (Interactive)
 
-**Live figure:** https://inflaim-study.github.io/Inflaim_MLTC_paper/  
+**Live figure:** [https://inflaim-study.github.io/Inflaim_MLTC_paper/](https://inflaim-study.github.io/Inflaim_MLTC_paper/index.html)  
 **Archive (snapshot + data):** https://doi.org/10.5281/zenodo.17153086
 
 This repository hosts the interactive **Supplementary Figure S1** for the InflAIM MLTC paper.  
